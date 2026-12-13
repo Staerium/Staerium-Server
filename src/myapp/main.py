@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: Eric Städler
+# SPDX-License-Identifier: AGPL-3.0-only
+
 """Entry point for Staerium Server application."""
 
 from __future__ import annotations

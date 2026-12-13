@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: Eric Städler
+# SPDX-License-Identifier: AGPL-3.0-only
+
 """Logging setup helpers for Staerium Server."""
 
 from __future__ import annotations

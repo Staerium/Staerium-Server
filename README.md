@@ -38,4 +38,12 @@ Startup prints detected IPs, connects to the KNX gateway (with optional auto-rec
 - Time programs: scheduled KNX writes run in the configured timezone, honour the bus time offset, and send either 1-bit on/off or 1-byte values.
 
 ## Licensing
-See `LICENSE.txt`.
+Copyright (c) Eric Städler
+
+Staerium Server is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License as published by the Free Software Foundation, version 3 (AGPL-3.0). See `LICENSE.txt` for the full license text.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.
+
+If you run a modified version of this software and let users interact with it over a network, the AGPL requires you to offer those users the corresponding source code of your modified version (section 13).
+
+Third-party dependency licenses are listed in `licenses.txt`.

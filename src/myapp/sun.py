@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: Eric Städler
+# SPDX-License-Identifier: AGPL-3.0-only
+
 import datetime
 import sys
 from pathlib import Path
